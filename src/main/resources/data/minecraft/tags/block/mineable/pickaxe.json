@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "solava_ancient_worlds:ancient_ore",
+    "solava_ancient_worlds:crystal_ore",
+    "solava_ancient_worlds:mythril_ore"
+  ]
+}

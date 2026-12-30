@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "SGS",
+    " C "
+  ],
+  "key": {
+    "C": {
+      "item": "solava_ancient_worlds:purified_crystal"
+    },
+    "S": {
+      "item": "solava_ancient_worlds:ancient_shard"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "I": {
+      "item": "solava_ancient_worlds:mythril_ingot"
+    }
+  },
+  "result": {
+    "id": "solava_ancient_worlds:ancient_amulet",
+    "count": 1
+  }
+}

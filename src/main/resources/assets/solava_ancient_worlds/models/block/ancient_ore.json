@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "solava_ancient_worlds:block/ancient_ore"
+  }
+}

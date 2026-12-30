@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "solava_ancient_worlds:item/mythril_ingot"
+  }
+}
