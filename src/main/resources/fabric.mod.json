@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "solava_ancient_worlds",
+  "version": "${version}",
+  "name": "Solava: Ancient Worlds",
+  "description": "Adds three new ores (Ancient, Crystal, Mythril), crafting materials, an amulet with night vision and two powerful tools.",
+  "authors": ["Slava05-06"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/solava_ancient_worlds/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "studio.solava.ancientworlds.SolavaAncientWorlds"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.10",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
